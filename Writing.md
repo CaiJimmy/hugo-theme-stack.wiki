@@ -43,3 +43,13 @@ image: "cover.jpg"
 ![Example image](example_image.jpg)
 
 ```
+
+## Add description and image to taxonomy item
+
+Create `_index.md` file under `content/{Taxonomy}/{Term}/`, with following structure:
+
+```
+title: "{Term}"
+description: "A description here"
+image: "cover.jpg"
+```
